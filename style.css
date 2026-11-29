@@ -49,15 +49,15 @@ button{
     background: transparent;
     color: white;
     font-size: 20px;
-    box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.1);
+    box-shadow: -8px -8px 15px rgba(245, 210, 210, 0.1);
     cursor: pointer;
     
 }
 .equalBTN{
-    background-color: #fb7c14;
+    background-color: #f06f05;
 }
 
 .operator{
-    color: green;
+    color: rgb(231, 5, 5);
 }
 
